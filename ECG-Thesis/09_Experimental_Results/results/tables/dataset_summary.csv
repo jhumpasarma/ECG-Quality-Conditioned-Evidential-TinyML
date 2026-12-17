@@ -1,0 +1,2 @@
+Num classes,Classes,Train beats (clean),Val beats (clean),"Test beats (clean, pristine)","Train beats (quality-augmented, 3x)","Val beats (quality-augmented, 3x)",Beat length (samples),Num leads,Train patients,Val patients,Test patients
+5,"NORM, MI, STTC, CD, HYP",23531,4960,4996,70593,14880,65,12,1981,425,425

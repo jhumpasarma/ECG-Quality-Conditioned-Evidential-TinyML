@@ -1,0 +1,5 @@
+group,n,unc_evidential_mean,unc_evidential_std,unc_quality_cond_mean,unc_quality_cond_std
+clean_normal,955,0.3230785,0.12719491,0.23721053,0.070524365
+clean_abnormal,4041,0.26034316,0.15385304,0.2025305,0.09109871
+noisy_normal,955,0.33467105,0.14423503,0.27205834,0.078227594
+noisy_abnormal,4041,0.2698949,0.15754957,0.2286354,0.100037046

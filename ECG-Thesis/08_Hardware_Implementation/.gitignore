@@ -1,0 +1,22 @@
+# Local environment and original output-bearing notebooks
+/venv/
+/ECG_Preprocessing_single_signal.ipynb
+/Preprocessing_30_ECG_signals_TFLITE_ESP32_Model.ipynb
+/archive/originals/notebooks/
+
+# Restricted ECG samples and patient-derived fixtures
+/ecg_rest_01.csv
+/_ecg_30_single_lead_recording.zip
+/ecg_single_lead_int8.tflite
+/ecg_model.h
+/recorded_ecg.h
+/firmware/esp32_s3/inference/recorded_ecg.h
+
+# Signal plots and models pending data/model release review
+/01_raw_ecg_full.png
+/02_raw_ecg_first_10s.png
+/03_raw_ecg_stable_region.png
+/04_ecg_frequency_spectrum.png
+/results/acquisition_plots/
+/models/ecg_single_lead_int8.tflite
+/firmware/esp32_s3/inference/ecg_model.h

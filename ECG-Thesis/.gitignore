@@ -1,0 +1,44 @@
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local PTB-XL source copy and patient-derived processed arrays/checkpoints
+binary_1dTinyML_CNN/raw_data/
+ECG_QCE_Project/data/
+ECG_QCE_Project/checkpoints/
+
+# Model artifacts pending data, licensing, and redistribution review
+*.keras
+*.h5
+*.tflite
+*.npy
+*.npz
+*.pkl
+
+# Hardware recordings, patient-derived fixtures, and acquisition outputs
+ECG_hardware/ecg_rest_01.csv
+ECG_hardware/_ecg_30_single_lead_recording.zip
+ECG_hardware/venv/
+ECG_hardware/recorded_ecg.h
+ECG_hardware/firmware/esp32_s3/inference/recorded_ecg.h
+ECG_hardware/**/ecg_model.h
+ECG_hardware/*.png
+ECG_hardware/results/acquisition_plots/
+ECG_hardware/docs/reports/*.docx
+
+# Local QCE checkpoints and processed arrays (includes patient IDs)
+ECG_QCE_Project/data/
+ECG_QCE_Project/checkpoints/
+ECG_QCE_Project/**/__pycache__/
+
+# Original notebooks are preserved locally; their cached outputs need release review
+08_Original_Notebooks_Archive/
+ECG_hardware/ECG_Preprocessing_single_signal.ipynb
+ECG_hardware/Preprocessing_30_ECG_signals_TFLITE_ESP32_Model.ipynb
+ECG_hardware/archive/originals/notebooks/
+
+# NOTE: organized and refined research notebooks also contain cached outputs.
+# Review or clear outputs in release copies before staging; Git ignore rules
+# cannot filter individual Jupyter cell outputs.
