@@ -176,6 +176,3 @@ This is a research prototype and should not be interpreted as a clinically valid
 3. Sensoy, M., Kaplan, L., & Kandemir, M. (2018). Evidential deep learning to quantify classification uncertainty. [arXiv:1806.01768](https://doi.org/10.48550/arXiv.1806.01768).
 4. Perez, E. et al. (2018). FiLM: Visual reasoning with a general conditioning layer. *AAAI*. [doi:10.1609/aaai.v32i1.11671](https://doi.org/10.1609/aaai.v32i1.11671).
 
-## Citation
-
-Project author metadata, release version, DOI, and repository URL have not been established in the inspected files. Do not cite the submitted manuscript as a published paper. When citing the experiments, identify the specific notebook, saved result table, dataset version, and run provenance; cite PTB-XL and relevant method papers separately.
